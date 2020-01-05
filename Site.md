@@ -6,4 +6,4 @@ Links and videos related to the project have been left.
 
 About the definition of OS.
 
-Link: https://sites.google.com/view/gaints-team-hn/project
+Link: https://sites.google.com/view/gaints-team-hn/home?authuser=0
