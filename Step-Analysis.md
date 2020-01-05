@@ -27,6 +27,7 @@ nasm -f bin boot .s -o boot.bin
 On the Linux mint In virtual box you need the other tools:
 
 1-GNU GRUB (Linux mint is installed on virtual box)
+
 2- GCC (assembly language)
 
 3- xorriso (creates, loads, manipulates ISO)
@@ -54,15 +55,25 @@ Then open the terminal and write the following:
 inside the desktop  MyOS:
 
 1-Creation document on MyOS folder called grub.cfg
+
 2-Creation document on MyOS folder called kernel.h
+
 3-Creation document on MyOS folder called kernel.c
+
 4-Creation document on MyOS folder called linker.ld
+
 These files are for reading from the keyboard
+
 6-Creation document on MyOS folder called Keyboard .h
+
 7-Creation document on MyOS folder called char.h
+
 8-Creation document on MyOS folder called char.c
+
 9-Creation document on MyOS folder called types.h
+
 10-Creation document on MyOS folder called utiles.c
+
 11-Creation document on MyOS folder called utiles.h
 
 #Finally Open the terminal of MyOS and write (sh run.sh) to run all of these documents   
