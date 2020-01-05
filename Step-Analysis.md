@@ -36,19 +36,21 @@ On the Linux mint In virtual box you need the other tools:
 
 5- Qemu (Emulator to boot our kernel in virtual machine)
 
+
 some command must written  on terminal:
 
-gcc --version    //to know version of the gcc must be 6.4 or more
+gcc --version    [to know version of the gcc must be 6.4 or more]
 
-man as           // the description of GNU
+man as           [the description of GNU]
 
-sudo apt-get install xorriso  // to install xorriso
+sudo apt-get install xorriso   [to install xorriso]
 
-man xorriso       //the description of xorriso
+man xorriso       [the description of xorriso]
 
-man grub-mkrescue  // the description of grub
+man grub-mkrescue  [the description of grub]
 
-sudo apt-get install qemu // to install qemu [emulation] 
+sudo apt-get install qemu  [to install qemu (emulation)]
+
 
 Then open the terminal and write the following:
 
