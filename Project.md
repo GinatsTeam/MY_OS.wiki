@@ -6,7 +6,8 @@ control and coordinates use of hardware among various application and users
 
 To develop our abilities and skills and start using the world of programming and design in a practical way in life and that we are able to keep pace with technological progress 
 
-STEPES:
+
+~STEPES:
 
 step 1: build virtual environment
 
