@@ -1,4 +1,4 @@
-                  <<< STEP(Building Virtual box) >>>
+                  <<< First steps(Building Virtual box) >>>
 
 Download the virtual box  program and create a version of the operating system (Mint Linux)
 
